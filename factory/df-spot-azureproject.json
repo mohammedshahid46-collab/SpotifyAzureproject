@@ -1,0 +1,16 @@
+{
+	"name": "df-spot-azureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "acfb387d-ae55-48e0-876b-22e40703a795",
+		"tenantId": "9103bcd3-17c2-42e6-89c1-ebd6f03e47e9"
+	}
+}
